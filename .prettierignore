@@ -2,3 +2,6 @@ dist/
 node_modules/
 recipes/node_modules/
 coverage/
+# Written by the devstack org-standards sync; edits are overwritten
+AGENTS.md
+.org-standards/
